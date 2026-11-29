@@ -16,6 +16,12 @@
 #     - Lists and the append method
 #     - String formatting with f-strings
 
+LINE_WIDTH = 50
+
+print("=" * LINE_WIDTH)
+print("Number Analyzer Program".center(LINE_WIDTH))
+print("=" * LINE_WIDTH)
+
 
 def check_odd_even(number):
     if number % 2 == 0:
@@ -48,4 +54,10 @@ def analyze_number(number):
     check_prime(number, factors)
 
 
-analyze_number(51)
+user_input = input("Enter a positive whole number: ")
+
+while not user_input.isdigit() or int(user_input) == 0:
+    print("Invalid input! Please enter a positive whole number.")
+    user_input = input("Enter a positive whole number: ")
+
+analyze_number(int(user_input))

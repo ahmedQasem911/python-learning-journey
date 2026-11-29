@@ -18,6 +18,12 @@
 #     - User input handling (strip, lower, split/join for clean input)
 #     - String formatting with f-strings
 
+LINE_WIDTH = 50
+
+print("=" * LINE_WIDTH)
+print("Food Order System".center(LINE_WIDTH))
+print("=" * LINE_WIDTH)
+
 italian_food = ["pasta bolognese", "pepperoni pizza", "margherita pizza", "lasagna"]
 
 egyptian_food = ["koshari", "ful medames", "taameya", "hawawshi", "molokhia"]

@@ -1,4 +1,38 @@
 # Student Grades Manager
+# ----------------------
+# A simple command-line program that stores a class's grades in a list and
+# practices the most common list operations, from displaying and updating
+# values to analyzing, sorting, and classifying them.
+#
+# How it works:
+#     1. The program starts with a list of student grades.
+#     2. Each task performs an operation on the list: display, update, add,
+#        insert, remove, analyze, sort, count, loop, or combine with another
+#        class.
+#     3. Bonus challenges classify each grade, count passing students, rank
+#        the students, and show how many students got specific grades.
+#     4. The result of each step is printed to the console.
+#
+# Tasks:
+#     - Task 1: Display the grades, access items by index, update a grade
+#     - Task 2: Add, insert, and remove grades (append, insert, pop)
+#     - Task 3: Analyze the grades (count, highest, lowest, sum, average)
+#     - Task 4: Sort the grades in ascending and descending order
+#     - Task 5: Count how many students got a specific grade
+#     - Task 6: Display each student's grade with a numbered loop
+#     - Task 7: Combine two classes into one list
+#     - Bonus: Grade classification, passing students, ranking, and
+#              grade distribution
+#
+# Concepts practiced:
+#     - Lists and indexing (positive and negative indices)
+#     - List methods (append, insert, pop, sort, count)
+#     - Built-in functions (len, max, min, sum)
+#     - Looping through lists with counters
+#     - Conditional logic (if / elif / else)
+#     - List concatenation with the + operator
+#     - String formatting with f-strings
+#     - Constants and text alignment (center, string repetition)
 
 LINE_WIDTH = 50
 

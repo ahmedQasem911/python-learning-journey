@@ -1,4 +1,44 @@
 # Personal Expense Tracker
+# ------------------------
+# A command-line program that tracks personal expenses in a list and checks
+# them against a monthly budget. It is built from small, reusable functions
+# and ends with an interactive menu and a final expense summary.
+#
+# How it works:
+#     1. The program starts with a list of expenses and a monthly budget
+#        (in EGP).
+#     2. Each task is written as a function that receives the expenses list
+#        and returns or prints a result.
+#     3. The functions are first tested with sample data, including adding new
+#        expenses and classifying different amounts.
+#     4. An interactive menu then lets the user display expenses, add a new
+#        expense, view the total, check the budget, or exit.
+#     5. When the user exits, a final summary of expenses and budget status
+#        is displayed.
+#
+# Tasks:
+#     - Task 1: Display all expenses with numbering
+#     - Task 2: Add a new expense to the list
+#     - Task 3: Calculate the total of all expenses
+#     - Task 4: Calculate the average expense
+#     - Task 5: Find the highest and lowest expenses
+#     - Task 6: Check the total against the monthly budget
+#     - Task 7: Count expenses above a spending limit
+#     - Bonus: Budget percentage used, expense classification
+#              (High / Medium / Low), an interactive menu, and a final
+#              expense summary
+#
+# Concepts practiced:
+#     - Lists and list methods (append)
+#     - Functions with parameters, return values, and docstrings
+#     - Reusing existing functions instead of repeating logic
+#     - Looping through lists with counters
+#     - Finding the maximum and minimum without built-in functions
+#     - Conditional logic (if / elif / else)
+#     - Edge cases (empty list, division by zero, invalid budget)
+#     - Menu-driven programs with while loops and break
+#     - User input validation (strip, isdigit)
+#     - String formatting with f-strings and multi-line strings
 
 # Initial expenses and monthly budget
 expenses = [150, 75, 200, 50, 120, 300, 90]

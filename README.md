@@ -62,7 +62,7 @@ python-learning-journey/
 - [x] 05 — Tuples, Dictionaries, & Sets
 - [x] 06 — Modules & Dependencies
 - [x] 07 — Errors & Exception Handling
-- [ ] 08 — Working With APIs
+- [x] 08 — Working With APIs
 - [ ] 09 — Strings & List Operations
 - [ ] 10 — Object-Oriented Programming
 - [ ] 11 — Working With Private APIs
